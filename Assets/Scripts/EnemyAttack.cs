@@ -23,6 +23,7 @@ public class EnemyAttack : MonoBehaviour
 
         //print("owie");
         target.TakeDamage(damage);
+        target.GetComponent<DisplayDamage>().ShowDamageImpact();
     }
 
 }
