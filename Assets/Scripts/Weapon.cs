@@ -32,6 +32,10 @@ public class Weapon : MonoBehaviour
 
     [SerializeField] TextMeshProUGUI ammoText;
 
+    [SerializeField] private AudioClip _audioClip;
+
+    [SerializeField] private AudioSource _audioSource;
+
     // Runs once when the object loads.
     void Awake()
     {
@@ -93,7 +97,10 @@ public class Weapon : MonoBehaviour
             PlayMuzzleFlash();
 
             ammo.ReduceCurrentAmmo(ammoType);
-            // Play a "shoot" sound?
+            // Play a "shoot" sound
+
+            _audioSource.clip = _audioClip;
+            _audioSource.Play();
 
             
         }

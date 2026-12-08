@@ -10,6 +10,9 @@ public class EnemyAI : MonoBehaviour
 
     [SerializeField] float turnSpeed = 5.0f;
 
+    [SerializeField] private AudioClip _audioClip;
+    [SerializeField] private AudioSource _audioSource;
+
     float distanceToTarget = Mathf.Infinity;
 
     private bool isProvoked = false;
@@ -31,6 +34,9 @@ public class EnemyAI : MonoBehaviour
     {
         if(health.isDead)
         {
+            _audioSource.clip = _audioClip;
+            _audioSource.Play();
+            
             enabled = false;
 
             nma.enabled = false;
