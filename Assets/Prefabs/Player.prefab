@@ -717,7 +717,7 @@ MonoBehaviour:
   - ammoType: 1
     ammoAmount: 2
   - ammoType: 2
-    ammoAmount: 1
+    ammoAmount: 0
 --- !u!114 &-1418350026072272912
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -31060,8 +31060,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 5
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 30c9d778dfc4d4fbdbdfc1d2bc8eeb43, type: 2}
+  m_sharedMaterial: {fileID: -4102400339559095643, guid: 30c9d778dfc4d4fbdbdfc1d2bc8eeb43, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -51892,6 +51892,79 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 0880d9ac631f24f409114af2781b3480, type: 3}
   m_PrefabInstance: {fileID: 2070450163}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2072015171
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5447224254839004220, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_Name
+      value: RevolverAmmo
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.57975
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.89019257
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 6.70004
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027270641609051553, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7100abad1797c8440a945c39ee8bd3be, type: 3}
 --- !u!4 &2074316935 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 297dfcc42826f8145b02724d1d95810a, type: 3}
@@ -53935,3 +54008,4 @@ SceneRoots:
   - {fileID: 1678428076}
   - {fileID: 1093964853}
   - {fileID: 1611198124}
+  - {fileID: 2072015171}
