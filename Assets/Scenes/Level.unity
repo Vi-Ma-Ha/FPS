@@ -47401,11 +47401,11 @@ PrefabInstance:
       objectReference: {fileID: 3893294199639930361}
     - target: {fileID: 6476519297170615146, guid: 855776767f79ff9499b095ce447502d5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.7
+      value: -4.033
       objectReference: {fileID: 0}
     - target: {fileID: 6476519297170615146, guid: 855776767f79ff9499b095ce447502d5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.02
+      value: -0.276
       objectReference: {fileID: 0}
     - target: {fileID: 6476519297170615146, guid: 855776767f79ff9499b095ce447502d5, type: 3}
       propertyPath: m_LocalPosition.z
