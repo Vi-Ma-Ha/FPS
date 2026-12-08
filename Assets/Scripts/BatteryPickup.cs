@@ -5,9 +5,6 @@ public class BatteryPickup : MonoBehaviour
     [SerializeField] float restoreAngle = 70f;
     [SerializeField] float addIntensity = 3f;
 
-    [SerializeField] private AudioClip _audioClip;
-
-    [SerializeField] private AudioSource _audioSource;
 
     void OnTriggerEnter(Collider other)
     {
@@ -22,8 +19,7 @@ public class BatteryPickup : MonoBehaviour
             flashlight.RestoreLightAngle(restoreAngle);
             flashlight.AddLightIntensity(addIntensity);
 
-            _audioSource.clip + _audioClip;
-            _audioSource.Play();
+           
 
             Destroy(gameObject);
         }
