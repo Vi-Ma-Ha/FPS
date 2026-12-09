@@ -258,7 +258,7 @@ GameObject:
   - component: {fileID: 614785475}
   - component: {fileID: 614785474}
   m_Layer: 5
-  m_Name: blah blah
+  m_Name: TaglineText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

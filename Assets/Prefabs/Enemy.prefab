@@ -97,7 +97,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   target: {fileID: 0}
-  chaseRange: 7
+  chaseRange: 8
   turnSpeed: 5
   _audioClip: {fileID: 8300000, guid: 114c2bcb39162456889bc22ff566404d, type: 3}
   _audioSource: {fileID: 6122049094499491687}
